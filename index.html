@@ -179,6 +179,17 @@ html,body{overflow-x:clip}
 @media (max-width:900px){.yo{grid-template-columns:1fr}.yo-foto{max-width:340px}}
 
 /* proceso */
+.resenas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);margin:0;padding:0;list-style:none}
+.resena{margin:0;padding:1.6rem 0 0;border-top:2px solid var(--linea)}
+.resenas li:nth-child(1) .resena{border-top-color:var(--cian)}
+.resenas li:nth-child(2) .resena{border-top-color:var(--violeta)}
+.resena-estrellas{color:#f5b301;letter-spacing:.15em;font-size:1rem}
+.resena blockquote{margin:.8rem 0 1.2rem;font-size:clamp(1.15rem,2vw,1.35rem);line-height:1.5;color:var(--blanco)}
+.resena figcaption{font-size:.95rem}
+.resena figcaption strong{display:block;color:var(--blanco)}
+.resenas-pie{margin-top:2rem}
+.resenas-pie a{color:var(--cian)}
+@media (max-width:760px){.resenas{grid-template-columns:1fr}}
 .pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;counter-reset:paso}
 .pasos li{counter-increment:paso;padding-top:1.4rem;border-top:2px solid var(--linea);position:relative}
 .pasos li::before{content:counter(paso);position:absolute;top:-1.05rem;left:0;width:2rem;height:2rem;border-radius:50%;background:var(--noche);border:2px solid var(--cian);color:var(--blanco);font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center}
@@ -438,6 +449,27 @@ main,.pie{position:relative;z-index:1}
         <p>Cuando trabajas conmigo hablas conmigo, desde el diagnóstico hasta el soporte. Y antes de proponerte nada, te digo si de verdad te compensa.</p>
         <p class="yo-firma">Alfonso Palomera Arnaldos</p>
       </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="opiniones" aria-labelledby="t-opiniones">
+    <div class="envoltorio">
+      <div class="intro">
+        <h2 id="t-opiniones">Lo que dicen quienes ya han trabajado conmigo.</h2>
+      </div>
+      <ul class="resenas">
+        <li><figure class="resena">
+          <div class="resena-estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+          <blockquote>Gran profesional y excelente trabajo.Estoy super contenta y me ha ayudado mucho en el día a día gestionando mi negocio.</blockquote>
+          <figcaption><strong>Patricia Menárguez</strong>Reseña en Google · noviembre de 2026</figcaption>
+        </figure></li>
+        <li><figure class="resena">
+          <div class="resena-estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+          <blockquote>Me ha encantado su profesionalidad y compromiso con el proyecto que ha desarrollado para nuestro colegio.</blockquote>
+          <figcaption><strong>Francisco José Peñalver Rojo</strong>Reseña en Google · noviembre de 2026</figcaption>
+        </figure></li>
+      </ul>
+      <p class="resenas-pie"><a href="https://maps.google.com/?cid=3718099208792988801" target="_blank" rel="noopener">Ver las reseñas en Google</a></p>
     </div>
   </section>
 
