@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nexpalia.net/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://nexpalia.net/llms.txt</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://nexpalia.net/aviso-legal.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://nexpalia.net/privacidad.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://nexpalia.net/cookies.html</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://nexpalia.net/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/agente-ia-whatsapp.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/chatbot-citas-clinicas.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/automatizacion-n8n.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/crm-arm-agentes-ia.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/calculadora.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/guia-citas.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/llms.txt</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/aviso-legal.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/privacidad.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://nexpalia.net/cookies.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

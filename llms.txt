@@ -11,6 +11,12 @@
 - Asistentes de voz que atienden llamadas (como parte de un proyecto)
 - Aplicaciones y soluciones a medida para empresas
 
+## Páginas de servicios
+- Agente de IA para WhatsApp Business: https://nexpalia.net/agente-ia-whatsapp.html
+- Agente de IA para clínicas (citas y recordatorios): https://nexpalia.net/chatbot-citas-clinicas.html
+- Automatización de procesos con n8n: https://nexpalia.net/automatizacion-n8n.html
+- Del CRM al ARM, gestión de clientes con agentes de IA: https://nexpalia.net/crm-arm-agentes-ia.html
+
 ## Cómo trabajamos
 Diagnóstico → Diseño → Desarrollo → Implantación → Evolución. Sesión de diagnóstico gratuita de 45 minutos, sin compromiso. Sin permanencia: la cuota mensual se cancela con 30 días de preaviso.
 
