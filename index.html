@@ -69,15 +69,15 @@ p{margin:0 0 1rem}
 .cabecera{position:fixed;inset:0 0 auto 0;z-index:50;transition:background-color .3s,border-color .3s;border-bottom:1px solid transparent}
 .cabecera.con-fondo{background:rgba(10,14,39,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom-color:var(--linea)}
 .cabecera .envoltorio{display:flex;align-items:center;gap:2rem;height:84px}
-.marca{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:750;font-size:1.45rem;letter-spacing:-.01em;margin-right:auto}
+.marca{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:750;font-size:1.45rem;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
 .marca img{width:52px;height:52px;filter:drop-shadow(0 0 10px rgba(0,224,204,.35))}
 .marca span,.degradado{background:linear-gradient(90deg,#00e0cc 0%,#3fb6f2 45%,#b44ef8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.menu{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
-.menu a{text-decoration:none;font-size:.97rem;color:var(--texto)}
+.menu{display:flex;gap:clamp(.8rem,1.3vw,1.6rem);list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-size:.95rem;color:var(--texto);white-space:nowrap}
 .menu a:hover{color:var(--blanco)}
 .cabecera .boton{padding:.6rem 1.1rem;font-size:.95rem}
 .abrir-menu{display:none;background:none;border:1px solid var(--linea);color:var(--blanco);border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.95rem;cursor:pointer}
-@media (max-width:900px){
+@media (max-width:1180px){
   .menu,.cabecera .boton-principal{display:none}
   .abrir-menu{display:block}
   .cabecera.menu-abierto{background:var(--noche)}
@@ -124,6 +124,7 @@ p{margin:0 0 1rem}
 .lista li::before{content:"";position:absolute;left:0;top:1.55rem;width:8px;height:2px;background:var(--acento)}
 .lista strong{color:var(--blanco);font-weight:600;display:block}
 .camino .enlace{color:var(--acento);font-weight:600;text-underline-offset:4px}
+.servicios-enlaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2rem}.servicios-enlaces a{display:block;padding:1.3rem 1.4rem;border:1px solid var(--linea);border-radius:18px;text-decoration:none;color:var(--blanco);font-weight:600;background:rgba(17,22,58,.55);transition:border-color .2s}.servicios-enlaces a span{display:block;font-weight:400;color:var(--texto);font-size:.95rem;margin-top:.35rem}.servicios-enlaces a:hover{border-color:var(--cian)}
 .mas-servicios{font-size:.95rem;margin-top:1.2rem;color:#8d92b0}.mas-servicios a{color:var(--blanco)}
 .camino-sectores{font-size:.95rem;color:#8d92b0}
 @media (max-width:900px){.caminos{grid-template-columns:1fr}.camino:first-child{border-right:0;border-bottom:1px solid var(--linea)}.camino-pyme,.camino-empresa{padding-left:var(--pad);padding-right:var(--pad)}}
@@ -297,6 +298,7 @@ main,.pie{position:relative;z-index:1}
       <ul class="menu" id="menu">
         <li><a href="#pymes">Pymes</a></li>
         <li><a href="#empresas">Empresas</a></li>
+        <li><a href="#servicios">Servicios</a></li>
         <li><a href="#demo">Probar la demo</a></li>
         <li><a href="calculadora.html">Calculadora</a></li>
         <li><a href="#quien-soy">Quién soy</a></li>
@@ -378,6 +380,19 @@ main,.pie{position:relative;z-index:1}
       </div>
     </div>
   </section>
+  <section class="seccion" id="servicios" aria-labelledby="t-servicios">
+    <div class="envoltorio">
+      <div class="intro"><h2 id="t-servicios">Cada servicio, explicado con calma.</h2></div>
+      <div class="servicios-enlaces">
+        <a href="agente-ia-whatsapp.html">Agente de IA para WhatsApp<span>Atiende, informa y agenda por WhatsApp a cualquier hora.</span></a>
+        <a href="chatbot-citas-clinicas.html">Agente para clínicas<span>Citas, recordatorios y dudas de pacientes por WhatsApp y web.</span></a>
+        <a href="automatizacion-n8n.html">Automatización con n8n<span>Conecta tus programas y quita el trabajo de copiar y pegar.</span></a>
+        <a href="crm-arm-agentes-ia.html">Del CRM al ARM<span>Un agente que mantiene tu CRM al día y hace los seguimientos.</span></a>
+        <a href="ia-orihuela-vega-baja.html">IA en Orihuela y la Vega Baja<span>En persona en Orihuela, la costa y toda la comarca.</span></a>
+      </div>
+    </div>
+  </section>
+
 
   <section class="seccion" id="demo" aria-labelledby="t-demo">
     <div class="envoltorio demo-rejilla">
